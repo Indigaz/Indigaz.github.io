@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indigaz — projects</title>
+<meta name="description" content="Projects by Indigaz: ESP32 tooling, MCP servers, and hardware hacking.">
+<style>
+  :root {
+    --bg: #0d1117;
+    --card: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --tag-bg: #1f2937;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { margin-bottom: 40px; }
+  h1 { margin: 0 0 6px; font-size: 2rem; letter-spacing: -0.02em; }
+  h1 a { color: var(--text); text-decoration: none; }
+  h1 a:hover { color: var(--accent); }
+  .tagline { color: var(--muted); margin: 0; font-size: 1.05rem; }
+  h2 {
+    font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--muted); margin: 40px 0 16px; font-weight: 600;
+  }
+  .grid {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 8px; padding: 18px 20px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .card:hover { border-color: var(--accent); }
+  .card h3 { margin: 0; font-size: 1.05rem; }
+  .card h3 a { color: var(--accent); text-decoration: none; }
+  .card h3 a:hover { text-decoration: underline; }
+  .card p { margin: 0; color: var(--muted); font-size: 0.92rem; flex-grow: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag {
+    background: var(--tag-bg); color: var(--muted); border-radius: 999px;
+    padding: 2px 10px; font-size: 0.75rem;
+  }
+  .older { display: flex; flex-direction: column; gap: 10px; }
+  .older .item {
+    background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+    padding: 12px 18px; font-size: 0.92rem;
+  }
+  .older .item a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .older .item a:hover { text-decoration: underline; }
+  .older .item span { color: var(--muted); }
+  footer {
+    margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 0.85rem;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><a href="https://github.com/Indigaz">Indigaz</a></h1>
+    <p class="tagline">Hardware hacking, ESP32 tooling, and MCP servers — bench-validated on real boards.</p>
+  </header>
+
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://github.com/Indigaz/bitpirate-mcp">bitpirate-mcp</a></h3>
+      <p>MCP server for the ESP32-Bit-Pirate: 53 tools across UART, SPI, I2C (master + slave),
+         1-Wire, DIO, PWM and scope capture, with on-device flash analysis. A port of
+         buspirate-mcp with a three-tier safety model, validated by a 92-step two-board
+         protocol battery.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">ESP32</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/Indigaz/ESP32-Bit-Pirate">ESP32-Bit-Pirate</a></h3>
+      <p>A hardware hacking tool with a web-based CLI that speaks every protocol.
+         My bench fork carries local patches rebased onto the upstream <code>pioarduino</code>
+         head, re-validated against a two-board ESP32-S3 rig.</p>
+      <div class="tags"><span class="tag">C++</span><span class="tag">firmware</span><span class="tag">fork</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/Indigaz/rig-responder">rig-responder</a></h3>
+      <p>Test-target firmware for the two-board ESP32-S3 validation rig: I2C slave @0x50,
+         1-Wire DS18B20 slave, UART echo/PONG responder, GPIO mirror, 1 kHz square wave
+         and a wiring audit for cross-connect verification.</p>
+      <div class="tags"><span class="tag">C++</span><span class="tag">test firmware</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/Indigaz/hermes-local-memory">hermes-local-memory</a></h3>
+      <p>Local-first SQLite memory provider for the Hermes Agent — durable facts,
+         peer cards and reflection, entirely on local disk.</p>
+      <div class="tags"><span class="tag">fork</span><span class="tag">memory</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/Indigaz/rpitx">rpitx</a></h3>
+      <p>RF transmitter for the Raspberry Pi — turn a Pi's GPIO into a software-defined
+         transmitter for amateur radio experiments.</p>
+      <div class="tags"><span class="tag">fork</span><span class="tag">RF</span></div>
+    </div>
+  </div>
+
+  <h2>Older hardware</h2>
+  <div class="older">
+    <div class="item"><a href="https://github.com/Indigaz/DIP-REFLOW">DIP-REFLOW</a>
+      — <span>all through-hole, Arduino-powered reflow oven controller</span></div>
+    <div class="item"><a href="https://github.com/Indigaz/Multi-Corder">Multi-Corder</a>
+      — <span>a tricorder-like device</span></div>
+    <div class="item"><a href="https://github.com/Indigaz/Tester-CMT-Arduino">Tester-CMT-Arduino</a>
+      — <span>CMT tester built on the Arduino platform as a test bed for further development</span></div>
+  </div>
+
+  <footer>
+    30 public repositories on
+    <a href="https://github.com/Indigaz">github.com/Indigaz</a> ·
+    page source: <a href="https://github.com/Indigaz/Indigaz.github.io">Indigaz.github.io</a>
+  </footer>
+</div>
+</body>
+</html>
