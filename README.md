@@ -3,8 +3,8 @@
 Source for my GitHub Pages site: <https://indigaz.github.io>
 
 A single static `index.html` (no build step, no Jekyll config) listing my
-active projects — ESP32 tooling, MCP servers, and hardware hacking — plus a
-few older builds.
+active projects — ESP32 tooling, MCP servers, hardware hacking, and
+in-browser CAM — plus a few older builds.
 
 ## Edit & deploy
 

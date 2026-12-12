@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Indigaz — projects</title>
-<meta name="description" content="Projects by Indigaz: ESP32 tooling, MCP servers, and hardware hacking.">
+<meta name="description" content="Projects by Indigaz: ESP32 tooling, MCP servers, hardware hacking, and in-browser CAM.">
 <style>
   :root {
     --bg: #0d1117;
@@ -47,6 +47,8 @@
   .card h3 a { color: var(--accent); text-decoration: none; }
   .card h3 a:hover { text-decoration: underline; }
   .card p { margin: 0; color: var(--muted); font-size: 0.92rem; flex-grow: 1; }
+  .card p a { color: var(--accent); text-decoration: none; }
+  .card p a:hover { text-decoration: underline; }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; }
   .tag {
     background: var(--tag-bg); color: var(--muted); border-radius: 999px;
@@ -72,7 +74,7 @@
 <div class="wrap">
   <header>
     <h1><a href="https://github.com/Indigaz">Indigaz</a></h1>
-    <p class="tagline">Hardware hacking, ESP32 tooling, and MCP servers — bench-validated on real boards.</p>
+    <p class="tagline">Hardware hacking, ESP32 tooling, MCP servers, and in-browser CAM — bench-validated on real boards.</p>
   </header>
 
   <h2>Projects</h2>
@@ -100,6 +102,15 @@
          softAP (RIGAP) bench uplink on 192.168.5.0/24 and a console-activated SPI
          slave role (RDID preset protocol).</p>
       <div class="tags"><span class="tag">C++</span><span class="tag">test firmware</span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/Indigaz/SVGcut">SVGcut+</a></h3>
+      <p>In-browser CAM for hobby CNC routers: import an SVG, select paths,
+         build cut operations and generate Gcode — with a WebGL toolpath
+         simulation and nothing to install. A fork of SVGcut/jscut carrying
+         a dark mode, modernised UI and bug fixes;
+         <a href="https://indigaz.github.io/SVGcut/app.html">run it live</a>.</p>
+      <div class="tags"><span class="tag">JavaScript</span><span class="tag">CAM</span><span class="tag">fork</span></div>
     </div>
     <div class="card">
       <h3><a href="https://github.com/Indigaz/hermes-local-memory">hermes-local-memory</a></h3>
